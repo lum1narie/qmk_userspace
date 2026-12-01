@@ -1,0 +1,47 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "qmkFirmware": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795727680,
+        "narHash": "sha256-pqQL3Zm3MAAyX+E+Gjo1YbO5OZZPZW+e+qWS5r/ZhVY=",
+        "ref": "refs/heads/master",
+        "rev": "261e936c14c7b732a2fd6c9bd2a5ac4f405a987f",
+        "revCount": 29696,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/qmk/qmk_firmware.git"
+      },
+      "original": {
+        "rev": "261e936c14c7b732a2fd6c9bd2a5ac4f405a987f",
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/qmk/qmk_firmware.git"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "qmkFirmware": "qmkFirmware"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
